@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Jeremy Collins — Websites by Jeremy" width="100%" />
+<img src="banner-v2.svg" alt="Jeremy Collins — Websites by Jeremy" width="100%" />
 
 [![Website](https://img.shields.io/badge/WEBSITE-JSCOLLINS.CO-000000?style=flat-square)](https://jscollins.co)
 [![Websites by Jeremy](https://img.shields.io/badge/BUSINESS-WEBSITESBYJEREMY.CO-212C5E?style=flat-square)](https://websitesbyjeremy.co)
