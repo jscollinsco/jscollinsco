@@ -1,12 +1,9 @@
 <div align="center">
 
-<img src="banner.svg" alt="Jeremy Collins — Websites by Jeremy and Crescent Calling" width="100%" />
-
-<a href="https://jscollins.co"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2800&pause=900&color=FBB03B&center=true&vCenter=true&width=760&lines=I+build+and+look+after+websites+for+small+businesses;Astro+sites+on+Cloudflare%2C+hosted+and+maintained;I+run+Crescent+Calling%2C+a+small+game+studio;Own+your+site.+Own+your+data." alt="I build and look after websites for small businesses" /></a>
+<img src="banner.svg" alt="Jeremy Collins — Websites by Jeremy" width="100%" />
 
 [![Website](https://img.shields.io/badge/WEBSITE-JSCOLLINS.CO-000000?style=flat-square)](https://jscollins.co)
 [![Websites by Jeremy](https://img.shields.io/badge/BUSINESS-WEBSITESBYJEREMY.CO-212C5E?style=flat-square)](https://websitesbyjeremy.co)
-[![Crescent Calling](https://img.shields.io/badge/STUDIO-CRESCENTCALLING.COM-111C2F?style=flat-square)](https://crescentcalling.com)
 [![X](https://img.shields.io/badge/X-JSCOLLINSCO-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/jscollinsco)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-JEREMYCOLLINS92-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremycollins92)
 
@@ -18,7 +15,7 @@ I build and look after websites for small businesses: development, hosting, and 
 
 I care about the unglamorous parts that keep a site alive: it stays up, the backups actually restore, and the owner owns the site and the data instead of renting them from a platform.
 
-On the side I run [Crescent Calling](https://crescentcalling.com), a small game studio. Our first game, Aura Ascendants, is in pre-production.
+On the side I build tools and experiments: agent workflows, macOS utilities, and small open-source projects.
 
 <table>
 <tr>
@@ -51,7 +48,6 @@ On the side I run [Crescent Calling](https://crescentcalling.com), a small game 
 |---|---|---|
 | [Websites by Jeremy](https://websitesbyjeremy.co) | Site Plans for small businesses: build, hosting, and maintenance | Astro, Cloudflare |
 | [jscollins.co](https://jscollins.co) | My own site, writing, and field guides | Astro, Cloudflare |
-| [Crescent Calling](https://crescentcalling.com) | A small game studio. Aura Ascendants is in pre-production | Roblox, Luau |
 | [discord-community-toolkit](https://github.com/jscollinsco/discord-community-toolkit) | Automod, moderation cases, and reports for a Discord community | TypeScript, discord.js, Postgres |
 | [penny-budget](https://github.com/jscollinsco/penny-budget) | Small self-hosted envelope budget. Give every dollar a job | TypeScript, Cloudflare |
 | [mac-os-message-extract](https://github.com/jscollinsco/mac-os-message-extract) | Exports Messages conversations as plain text or Markdown, read-only | Swift, macOS |
@@ -80,10 +76,6 @@ On the side I run [Crescent Calling](https://crescentcalling.com), a small game 
 ![Swift](https://img.shields.io/badge/SWIFT-F05138?style=for-the-badge&logo=swift&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Game Development
-
-![Roblox](https://img.shields.io/badge/ROBLOX-000000?style=for-the-badge&logo=roblox&logoColor=white)
-![Luau](https://img.shields.io/badge/LUAU-00A2FF?style=for-the-badge&logo=lua&logoColor=white)
 
 ## Get in touch
 
