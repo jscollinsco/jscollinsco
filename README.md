@@ -1,89 +1,56 @@
 <div align="center">
 
-<img src="banner-v2.svg" alt="Jeremy Collins — Websites by Jeremy" width="100%" />
+<img src="banner-v3.svg" alt="Jeremy Collins — Making things for the internet" width="100%" />
 
-[![Website](https://img.shields.io/badge/WEBSITE-JSCOLLINS.CO-000000?style=flat-square)](https://jscollins.co)
-[![Websites by Jeremy](https://img.shields.io/badge/BUSINESS-WEBSITESBYJEREMY.CO-212C5E?style=flat-square)](https://websitesbyjeremy.co)
-[![X](https://img.shields.io/badge/X-JSCOLLINSCO-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/jscollinsco)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-JEREMYCOLLINS92-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeremycollins92)
+[Website](https://jscollins.co) &nbsp;·&nbsp; [Websites by Jeremy](https://websitesbyjeremy.co) &nbsp;·&nbsp; [X](https://x.com/jscollinsco) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jeremycollins92)
 
 </div>
 
-## About
+I've been making things on the internet for way too long. I blame phpBB.
 
-I build and look after websites for small businesses: development, hosting, and maintenance for one monthly price, everything handled in writing. I have run [Websites by Jeremy](https://websitesbyjeremy.co) since 2020, and most of what I ship now is Astro on Cloudflare.
+Since 2020, I've run **[Websites by Jeremy](https://websitesbyjeremy.co)**, building, hosting, and maintaining websites for small businesses. Most of what I ship today runs on Astro and Cloudflare.
 
-I care about the unglamorous parts that keep a site alive: it stays up, the backups actually restore, and the owner owns the site and the data instead of renting them from a platform.
+I care about the unglamorous parts of software: things that stay up, backups that actually restore, and people owning what they pay for.
 
-On the side I build tools and experiments: agent workflows, macOS utilities, and small open-source projects.
+## What I'm building
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**[Websites by Jeremy](https://websitesbyjeremy.co)** — My independent website business. Development, hosting, and ongoing maintenance under one monthly plan.
 
-**What I do**
+**Agent orchestration** — Experimenting with ways to coordinate coding agents, delegate work, and keep humans in control. I write about these workflows on [my blog](https://jscollins.co/blog/rex-terminal).
 
-- Build fast, plain Astro sites
-- Host and maintain them end to end
-- Rescue sites that have gone wrong
-- Automate the boring parts
+**macOS developer tools** — Exploring faster ways to launch and work with terminal-based AI agents from the desktop.
 
-</td>
-<td width="50%" valign="top">
+## Selected open source
 
-**How I work**
+| Project | What it does |
+|---|---|
+| [penny-budget](https://github.com/jscollinsco/penny-budget) | Self-hosted envelope budgeting on Cloudflare. |
+| [mac-os-message-extract](https://github.com/jscollinsco/mac-os-message-extract) | Read-only export of Apple Messages to text or Markdown. |
+| [discord-community-toolkit](https://github.com/jscollinsco/discord-community-toolkit) | Automod, moderation cases, and community reports. |
+| [gatekeeper-browser-run](https://github.com/jscollinsco/gatekeeper-browser-run) | Read-only browser screenshots and page text for agents. |
 
-- Written and asynchronous, no meetings
-- One monthly price, cancel anytime
-- You own your site and your data
-- Plain CSS, no framework soup
+## My everyday stack
 
-</td>
-</tr>
-</table>
+![Astro](https://img.shields.io/badge/Astro-18243B?style=flat-square&logo=astro&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-18243B?style=flat-square&logo=cloudflare&logoColor=F38020)
+![TypeScript](https://img.shields.io/badge/TypeScript-18243B?style=flat-square&logo=typescript&logoColor=72B5F9)
+![Swift](https://img.shields.io/badge/Swift-18243B?style=flat-square&logo=swift&logoColor=F05138)
+![Node.js](https://img.shields.io/badge/Node.js-18243B?style=flat-square&logo=nodedotjs&logoColor=8CC84B)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18243B?style=flat-square&logo=githubactions&logoColor=72B5F9)
+![SQLite](https://img.shields.io/badge/SQLite-18243B?style=flat-square&logo=sqlite&logoColor=white)
 
-## Things I build
+## Writing & field guides
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Websites by Jeremy](https://websitesbyjeremy.co) | Site Plans for small businesses: build, hosting, and maintenance | Astro, Cloudflare |
-| [jscollins.co](https://jscollins.co) | My own site, writing, and field guides | Astro, Cloudflare |
-| [discord-community-toolkit](https://github.com/jscollinsco/discord-community-toolkit) | Automod, moderation cases, and reports for a Discord community | TypeScript, discord.js, Postgres |
-| [penny-budget](https://github.com/jscollinsco/penny-budget) | Small self-hosted envelope budget. Give every dollar a job | TypeScript, Cloudflare |
-| [mac-os-message-extract](https://github.com/jscollinsco/mac-os-message-extract) | Exports Messages conversations as plain text or Markdown, read-only | Swift, macOS |
+I document what I learn while building and operating software.
 
-## Skills
+- [Rex Terminal: Agents Running Agents](https://jscollins.co/blog/rex-terminal)
+- [More writing and field guides](https://jscollins.co)
 
-### Websites
-
-![Astro](https://img.shields.io/badge/ASTRO-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-### Hosting & Infrastructure
-
-![Cloudflare](https://img.shields.io/badge/CLOUDFLARE-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GITHUB%20ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Tailscale](https://img.shields.io/badge/TAILSCALE-242424?style=for-the-badge&logo=tailscale&logoColor=white)
-![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### Automation & Data
-
-![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Stripe](https://img.shields.io/badge/STRIPE-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Swift](https://img.shields.io/badge/SWIFT-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-
-## Get in touch
-
-- Email: [jeremy@jscollins.co](mailto:jeremy@jscollins.co)
-- Website: [jscollins.co](https://jscollins.co)
-- Business: [websitesbyjeremy.co](https://websitesbyjeremy.co)
+---
 
 <div align="center">
+
+[Get in touch](mailto:jeremy@jscollins.co) &nbsp;·&nbsp; [jscollins.co](https://jscollins.co)
 
 <sub>Own your site. Own your data.</sub>
 
